@@ -1,0 +1,2 @@
+![Server](https://github.com/MatyiFKBT/travel/workflows/Server/badge.svg)
+[![codecov](https://codecov.io/gh/MatyiFKBT/travel/branch/master/graph/badge.svg?token=R0HPPPE3L1)](https://codecov.io/gh/MatyiFKBT/travel)
