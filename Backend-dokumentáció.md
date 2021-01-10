@@ -1,5 +1,3 @@
-# Backend dokumentáció
-
 ## Fejlesztői környezet ismertetése
 
 IDE: Visual Studio Code
