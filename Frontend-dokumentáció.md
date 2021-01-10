@@ -1,5 +1,3 @@
-# Frontend dokumentáció
-
 ## Esetdiagramm
 
 ## Fejlesztői környezet
